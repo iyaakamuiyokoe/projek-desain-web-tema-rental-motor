@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SPORTRENT - Rental Motor Sport Semarang</title>
+    <link href="vendor/bootstrap.min.css" rel="stylesheet" />
+    <link href="vendor/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body id="atas">
+    <nav aria-label="Menu utama" class="navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          SPORTRENT
+          <small class="d-block">RENTAL MOTOR SPORT</small>
+        </a>
+        <button
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+          class="navbar-toggler"
+          data-bs-target="#navbarMenu"
+          data-bs-toggle="collapse"
+          type="button"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <div class="navbar-nav ms-auto" id="menu"></div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="hero-section py-5">
+        <div class="container">
+          <div class="row align-items-center g-4 gy-4">
+            <div class="col-lg-5 hero-content">
+              <span class="hero-subtitle">PREMIUM SPORT MOTORCYCLE RENTAL</span>
+              <h1>Rental Motor Sport Premium di Semarang</h1>
+              <p>
+                Nikmati pengalaman berkendara yang berbeda dengan pilihan motor sport premium dari SPORTRENT.
+                Temukan motor favoritmu dan jelajahi perjalanan dengan lebih menyenangkan.
+              </p>
+              <a class="btn btn-sportrent" href="rental.html">
+                Jelajahi Motor
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+            <div class="col-lg-7 hero-carousel-column">
+              <div
+                class="carousel slide carousel-fade"
+                data-bs-interval="5000"
+                data-bs-pause="hover"
+                data-bs-ride="carousel"
+                data-bs-wrap="true"
+                id="motorHeroCarousel"
+              >
+                <div class="carousel-indicators">
+                  <button
+                    aria-current="true"
+                    aria-label="Harley-Davidson"
+                    class="active"
+                    data-bs-slide-to="0"
+                    data-bs-target="#motorHeroCarousel"
+                    type="button"
+                  ></button>
+                  <button
+                    aria-label="Kawasaki Ninja"
+                    data-bs-slide-to="1"
+                    data-bs-target="#motorHeroCarousel"
+                    type="button"
+                  ></button>
+                  <button
+                    aria-label="Yamaha R1"
+                    data-bs-slide-to="2"
+                    data-bs-target="#motorHeroCarousel"
+                    type="button"
+                  ></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <div class="hero-slide-content overflow-hidden rounded-4">
+                      <img alt="Harley-Davidson Sportster 1200" class="img-fluid w-100" src="img/hurley.webp" />
+                      <div class="hero-slide-caption text-white">
+                        <span>CLASSIC CRUISER</span>
+                        <h3>Harley-Davidson Sportster 1200</h3>
+                        <p>Experience the classic ride.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="hero-slide-content overflow-hidden rounded-4">
+                      <img alt="Kawasaki Ninja ZX-25R" class="img-fluid w-100" src="img/zx.webp" />
+                      <div class="hero-slide-caption text-white">
+                        <span>SPORT MOTORCYCLE</span>
+                        <h3>Kawasaki Ninja ZX-25R</h3>
+                        <p>Feel the power of sport performance.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="hero-slide-content overflow-hidden rounded-4">
+                      <img alt="Yamaha R1" class="img-fluid w-100" src="img/r1.webp" />
+                      <div class="hero-slide-caption text-white">
+                        <span>SUPERBIKE COLLECTION</span>
+                        <h3>Yamaha R1</h3>
+                        <p>Experience a premium superbike.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  aria-label="Sebelumnya"
+                  class="carousel-control-prev"
+                  data-bs-slide="prev"
+                  data-bs-target="#motorHeroCarousel"
+                  type="button"
+                >
+                  <span aria-hidden="true" class="carousel-control-prev-icon"></span>
+                </button>
+                <button
+                  aria-label="Selanjutnya"
+                  class="carousel-control-next"
+                  data-bs-slide="next"
+                  data-bs-target="#motorHeroCarousel"
+                  type="button"
+                >
+                  <span aria-hidden="true" class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="popular-section py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="section-heading text-center mb-5">
+            <span class="catalog-eyebrow">OUR COLLECTION</span>
+            <h2 class="section-title">Motor Populer</h2>
+            <p class="text-muted">Pilihan motor favorit untuk menemani perjalananmu.</p>
+          </div>
+          <div class="row g-4" id="homePopularMotors"></div>
+          <div class="text-center mt-5">
+            <a class="btn btn-sportrent" href="rental.html">
+              Lihat Semua Motor
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="features-section py-5">
+        <div class="container">
+          <div class="section-heading text-center mb-5">
+            <span class="catalog-eyebrow">WHY SPORTRENT</span>
+            <h2 class="section-title">Mengapa Memilih Kami?</h2>
+            <p class="text-muted">Pengalaman penyewaan motor yang praktis dan nyaman.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="feature-card text-center card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="feature-icon fs-2 mb-2"><i class="bi bi-bicycle"></i></div>
+                <h5>Pilihan Motor Premium</h5>
+                <p>Beragam pilihan motor untuk menemani kebutuhan perjalananmu.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card text-center card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="feature-icon fs-2 mb-2"><i class="bi bi-calendar-check"></i></div>
+                <h5>Pemesanan Praktis</h5>
+                <p>Ajukan penyewaan melalui formulir yang mudah digunakan.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card text-center card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="feature-icon fs-2 mb-2"><i class="bi bi-shield-check"></i></div>
+                <h5>Informasi Transparan</h5>
+                <p>Periksa harga dan ketentuan sewa sebelum melakukan booking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="testimonial-section py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="section-heading text-center mb-5">
+            <span class="catalog-eyebrow">CUSTOMER EXPERIENCE</span>
+            <h2 class="section-title">Pengalaman Pelanggan</h2>
+            <p class="text-muted">Contoh tampilan ulasan untuk demonstrasi website.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="testimonial-card card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="testimonial-stars text-warning mb-2">★★★★★</div>
+                <p>“Pilihan motor menarik dan proses pemesanan terasa mudah.”</p>
+                <h6>Andi Pratama</h6>
+                <small>Contoh ulasan</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="testimonial-card card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="testimonial-stars text-warning mb-2">★★★★★</div>
+                <p>“Informasi harga dan ketentuan penyewaan mudah dipahami.”</p>
+                <h6>Rizky Saputra</h6>
+                <small>Contoh ulasan</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="testimonial-card card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="testimonial-stars text-warning mb-2">★★★★★</div>
+                <p>“Tampilan website nyaman dan pilihan motornya menarik.”</p>
+                <h6>Dimas Aditya</h6>
+                <small>Contoh ulasan</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section text-center py-5 text-white">
+        <div class="container">
+          <span class="catalog-eyebrow">START YOUR JOURNEY</span>
+          <h2>Siap Memulai Perjalananmu?</h2>
+          <p>Temukan motor favoritmu dan ajukan penyewaan bersama SPORTRENT.</p>
+          <a class="btn btn-light rounded-pill px-4" href="rental.html">
+            Booking Sekarang
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="text-center text-white py-4">
+      <strong>SPORTRENT</strong>
+      <p>Rental Motor Sport Premium di Semarang</p>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mb-3">
+        <a href="index.html">Home</a>
+        <a href="rental.html">Rental Motor</a>
+        <a href="ketentuan.html">Ketentuan Sewa</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <small>© 2026 SPORTRENT. All Rights Reserved.</small>
+      <a
+        aria-label="Kembali ke atas"
+        class="btn btn-light rounded-circle position-fixed bottom-0 end-0 m-3 d-none"
+        href="#atas"
+        id="keAtas"
+      >
+        <i class="bi bi-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

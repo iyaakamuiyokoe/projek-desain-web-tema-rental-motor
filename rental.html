@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rental Motor - SPORTRENT</title>
+    <link href="vendor/bootstrap.min.css" rel="stylesheet" />
+    <link href="vendor/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body id="atas">
+    <nav aria-label="Menu utama" class="navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          SPORTRENT
+          <small class="d-block">RENTAL MOTOR SPORT</small>
+        </a>
+        <button
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+          class="navbar-toggler"
+          data-bs-target="#navbarMenu"
+          data-bs-toggle="collapse"
+          type="button"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <div class="navbar-nav ms-auto" id="menu"></div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="page-header text-center text-white py-5">
+        <div class="container">
+          <span class="catalog-eyebrow">SPORTRENT COLLECTION</span>
+          <h1>Temukan Motor Impianmu</h1>
+          <p>Pilihan motor premium untuk pengalaman berkendara yang berbeda.</p>
+        </div>
+      </section>
+      <section class="rental-catalog-section py-5">
+        <div class="container">
+          <div class="catalog-intro mb-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <div>
+              <h2 class="section-title">Pilihan Motor Kami</h2>
+              <p class="text-muted mb-0">Temukan motor yang sesuai dengan perjalananmu.</p>
+            </div>
+            <a class="btn btn-sportrent" href="formulir.html">
+              <i class="bi bi-calendar-check"></i>
+              Booking Sekarang
+            </a>
+          </div>
+          <div class="catalog-filter mb-4 card border-0 shadow-sm rounded-4 p-4">
+            <div class="row g-3">
+              <div class="col-lg-4 col-md-6">
+                <label class="form-label fw-semibold" for="searchMotor">Cari Motor</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="bi bi-search"></i></span>
+                  <input
+                    class="form-control"
+                    id="searchMotor"
+                    placeholder="Cari nama atau ID motor"
+                    type="search"
+                  />
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <label class="form-label fw-semibold" for="filterCategory">Kategori Motor</label>
+                <select class="form-select" id="filterCategory">
+                  <option value="">Semua Kategori</option>
+                  <option value="Sport">Sport</option>
+                  <option value="Cruiser">Cruiser</option>
+                  <option value="Superbike">Superbike</option>
+                </select>
+              </div>
+              <div class="col-lg-2 col-md-6">
+                <label class="form-label fw-semibold" for="filterStatus">Status</label>
+                <select class="form-select" id="filterStatus">
+                  <option value="">Semua Status</option>
+                  <option value="Tersedia">Tersedia</option>
+                  <option value="Disewa">Disewa</option>
+                </select>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <label class="form-label fw-semibold" for="sortMotor">Urutkan</label>
+                <select class="form-select" id="sortMotor">
+                  <option value="">Default</option>
+                  <option value="low">Harga Terendah</option>
+                  <option value="high">Harga Tertinggi</option>
+                  <option value="name">Nama A-Z</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="catalog-result-bar mb-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <p class="mb-0">
+              Menampilkan
+              <strong aria-live="polite" id="motorCount">0</strong>
+              motor
+            </p>
+            <button class="btn btn-outline-secondary btn-sm" id="resetMotorFilter">
+              <i class="bi bi-arrow-counterclockwise"></i>
+              Reset Filter
+            </button>
+          </div>
+          <div class="row g-4" id="motorCatalog"></div>
+        </div>
+      </section>
+      <section class="management-section py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+            <div>
+              <span class="catalog-eyebrow">ADMINISTRATION</span>
+              <h2 class="section-title">Pengelolaan Data Motor</h2>
+              <p class="text-muted mb-0">Kelola data motor SPORTRENT.</p>
+            </div>
+            <button class="btn btn-sportrent" data-bs-target="#motorModal" data-bs-toggle="modal">
+              <i class="bi bi-plus-circle"></i>
+              Tambah Motor
+            </button>
+          </div>
+          <div class="management-table">
+            <div class="table-responsive rounded-3 border bg-white">
+              <table class="table table-hover align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th scope="col">ID Motor</th>
+                    <th scope="col">Nama Motor</th>
+                    <th scope="col">Kategori</th>
+                    <th scope="col">Harga/Hari</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="motorTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div aria-labelledby="motorModalTitle" class="modal fade" id="motorModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content motor-form-modal">
+          <form id="motorForm">
+            <div class="modal-header">
+              <h5 class="modal-title" id="motorModalTitle">Tambah Motor</h5>
+              <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+            </div>
+            <div class="modal-body">
+              <input id="motorId" type="hidden" />
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorName">Nama Motor</label>
+                <input
+                  class="form-control"
+                  id="motorName"
+                  pattern=".*\S.*"
+                  placeholder="Contoh: Kawasaki Ninja ZX-25R"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorCategory">Kategori Motor</label>
+                <select class="form-select" id="motorCategory" required="">
+                  <option value="">Pilih kategori</option>
+                  <option value="Sport">Sport</option>
+                  <option value="Cruiser">Cruiser</option>
+                  <option value="Superbike">Superbike</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorPrice">Harga Sewa per Hari</label>
+                <input
+                  class="form-control"
+                  id="motorPrice"
+                  max="1000000000000"
+                  min="1"
+                  placeholder="Contoh: 750000"
+                  required=""
+                  type="number"
+                />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorStatus">Status Motor</label>
+                <select class="form-select" id="motorStatus">
+                  <option value="Tersedia">Tersedia</option>
+                  <option value="Disewa">Disewa</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorImage">Nama File Gambar</label>
+                <input
+                  class="form-control"
+                  id="motorImage"
+                  pattern="[a-zA-Z0-9_ .\-]+\.(jpg|jpeg|webp|png|gif|avif)"
+                  placeholder="Contoh: zx.webp"
+                  title="Nama gambar di folder img dengan ekstensi huruf kecil, misalnya zx.webp"
+                  type="text"
+                />
+                <small class="text-muted">Masukkan nama file gambar yang ada di folder img.</small>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="motorDescription">Deskripsi Motor</label>
+                <textarea
+                  class="form-control"
+                  id="motorDescription"
+                  placeholder="Deskripsi singkat motor"
+                  rows="3"
+                ></textarea>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-light" data-bs-dismiss="modal" type="button">Batal</button>
+              <button class="btn btn-sportrent" type="submit">Simpan Motor</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div aria-labelledby="motorDetailModalTitle" class="modal fade" id="motorDetailModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content motor-detail-modal">
+          <div class="modal-header">
+            <h5 class="modal-title" id="motorDetailModalTitle">Detail Motor</h5>
+            <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <div class="motor-detail-image overflow-hidden rounded-4">
+                  <img alt="Detail Motor" class="img-fluid w-100" id="detailMotorImage" src="img/hurley.webp" />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <span class="catalog-eyebrow" id="detailMotorCategory">KATEGORI MOTOR</span>
+                <h3 class="detail-motor-title" id="detailMotorName">Nama Motor</h3>
+                <p class="detail-motor-description" id="detailMotorDescription">Deskripsi motor.</p>
+                <h4 class="motor-detail-price" id="detailMotorPrice">Rp0 / hari</h4>
+                <p class="detail-status">
+                  Status:
+                  <strong id="detailMotorStatus">Tersedia</strong>
+                </p>
+                <a class="btn btn-sportrent" href="formulir.html" id="detailBookingButton">
+                  Booking Motor
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="text-center text-white py-4">
+      <strong>SPORTRENT</strong>
+      <p>Rental Motor Sport Premium di Semarang</p>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mb-3">
+        <a href="index.html">Home</a>
+        <a href="rental.html">Rental Motor</a>
+        <a href="ketentuan.html">Ketentuan Sewa</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <small>© 2026 SPORTRENT. All Rights Reserved.</small>
+      <a
+        aria-label="Kembali ke atas"
+        class="btn btn-light rounded-circle position-fixed bottom-0 end-0 m-3 d-none"
+        href="#atas"
+        id="keAtas"
+      >
+        <i class="bi bi-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

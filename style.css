@@ -1,0 +1,250 @@
+:root {
+  --teal: #07545d;
+  --dark: #063f46;
+  --brown: #b98275;
+  --bs-body-color: #102f3b;
+  --bs-body-font-family: Arial, Helvetica, sans-serif;
+  --bs-link-color-rgb: 7, 84, 93;
+}
+
+body {
+  overflow-wrap: anywhere;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.7;
+}
+
+.navbar, .cta-section {
+  background: var(--teal);
+}
+
+.navbar-brand {
+  letter-spacing: .05em;
+  line-height: 1.15;
+  font-size: 1.45rem;
+}
+
+.navbar-brand small {
+  font-size: .58rem;
+  letter-spacing: .18em;
+}
+
+.navbar-nav .nav-link {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: .72rem;
+  color: #ecf5f6;
+  white-space: nowrap;
+}
+
+.nav-link:hover, .navbar-nav .nav-link.active {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: #efb6a8;
+  text-underline-offset: .45rem;
+  text-decoration-thickness: 2px;
+}
+
+.navbar-collapse {
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.btn-sportrent {
+  --bs-btn-bg: var(--teal);
+  --bs-btn-color: white;
+  --bs-btn-hover-bg: var(--dark);
+  --bs-btn-hover-color: white;
+  --bs-btn-active-bg: var(--dark);
+  --bs-btn-active-color: white;
+  --bs-btn-disabled-bg: var(--teal);
+  --bs-btn-disabled-color: white;
+  --bs-btn-focus-shadow-rgb: 7, 84, 93;
+  border-radius: 2rem;
+  padding: .65rem 1.3rem;
+  font-weight: 600;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.1;
+  margin: 1rem 0;
+  letter-spacing: -.035em;
+}
+
+.hero-content p, .card p, .about-description {
+  color: #526670;
+}
+
+.catalog-eyebrow, .hero-subtitle, .blog-category, .hero-slide-caption span {
+  font-size: .75rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #975849;
+}
+
+.hero-slide-content {
+  position: relative;
+  background: var(--dark);
+}
+
+.hero-slide-content img {
+  height: clamp(220px, 25vw, 350px);
+  object-fit: contain;
+  background: white;
+}
+
+.hero-slide-caption {
+  padding: 1rem 10% 2.5rem;
+  min-height: 10rem;
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+  background-color: var(--dark);
+  border-radius: 50%;
+  background-size: 65%;
+}
+
+.hero-slide-caption span, .page-header .catalog-eyebrow {
+  color: #ffd0c6;
+}
+
+.hero-slide-caption p, .page-header p, .card p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-slide-caption h3 {
+  margin: .4rem 0;
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  min-height: clamp(235px, 26vw, 440px);
+  background: linear-gradient(90deg, #032a2f99 40%, transparent 85%), url("img/banner-motor.webp") right center / cover;
+  background-color: var(--teal);
+}
+
+.page-header .container {
+  text-align: left;
+  padding-right: 35%;
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+}
+
+.section-title, .about-title, .vision-heading, .harga, .motor-detail-price,
+.feature-icon, .terms-icon, .contact-icon, .vision-icon, .success-icon, .feature-item i {
+  color: var(--teal);
+}
+
+.section-line {
+  width: 3rem;
+  height: .25rem;
+  margin-bottom: 1rem;
+  background: var(--brown);
+}
+
+.page-header .section-line {
+  margin-inline: 0;
+}
+
+.foto-motor, .gallery-item img, .blog-image img, img.blog-image, .about-image img, .motor-detail-image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: white;
+}
+
+img[src$="motorbike.svg"] {
+  background: linear-gradient(140deg, #e1f1ef, #a2cbc8);
+  object-fit: contain;
+  padding: 12%;
+  aspect-ratio: 16 / 10;
+}
+
+.aksi > * {
+  flex: 1;
+  border-radius: 2rem;
+}
+
+.booking-card, .terms-note {
+  max-width: 850px;
+  margin-inline: auto;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 .2rem #07545d20;
+}
+
+.form-check-input:checked {
+  background-color: var(--teal);
+  border-color: var(--teal);
+}
+
+.table thead {
+  --bs-table-bg: var(--teal);
+  --bs-table-color: white;
+}
+
+.table th, .table td {
+  padding: .9rem;
+  min-width: 6rem;
+  overflow-wrap: normal;
+}
+
+.table td:nth-child(2), .table td:nth-child(3) {
+  min-width: 10rem;
+  overflow-wrap: anywhere;
+}
+
+.blog-detail {
+  scroll-margin-top: 5rem;
+}
+
+footer {
+  background: var(--dark);
+}
+
+footer a {
+  color: inherit;
+}
+
+#keAtas {
+  z-index: 1020;
+  color: var(--teal);
+  box-shadow: 0 3px 12px #0002;
+}
+
+@media (max-width: 991.98px) {
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-content p {
+    max-width: 38rem;
+    margin-inline: auto;
+  }
+}
+
+
+@media (max-width: 767.98px) {
+  .page-header {
+    background-position: 84% center;
+    background-color: #032a2f80;
+    background-blend-mode: normal, multiply;
+  }
+
+  .page-header .container {
+    padding-right: 1rem;
+  }
+}

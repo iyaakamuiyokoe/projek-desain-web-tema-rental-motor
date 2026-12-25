@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Galeri | SPORTRENT</title>
+    <link href="vendor/bootstrap.min.css" rel="stylesheet" />
+    <link href="vendor/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body id="atas">
+    <nav aria-label="Menu utama" class="navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          SPORTRENT
+          <small class="d-block">RENTAL MOTOR SPORT</small>
+        </a>
+        <button
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+          class="navbar-toggler"
+          data-bs-target="#navbarMenu"
+          data-bs-toggle="collapse"
+          type="button"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <div class="navbar-nav ms-auto" id="menu"></div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="page-header text-center text-white py-5">
+        <div class="container">
+          <div class="section-line"></div>
+          <h1>Galeri SPORTRENT</h1>
+          <p>Kenali lebih dekat koleksi motor sport kami melalui galeri SPORTRENT.</p>
+        </div>
+      </section>
+      <section class="gallery-section py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Harley Davidson Sportster" class="img-fluid w-100" src="img/hurley.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Harley-Davidson</h5>
+                  <p>Sportster Series</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Kawasaki Ninja ZX-25R" class="img-fluid w-100" src="img/zx.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Kawasaki Ninja</h5>
+                  <p>ZX-25R</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Yamaha R1" class="img-fluid w-100" src="img/r1.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Yamaha</h5>
+                  <p>R1 Super Sport</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Honda CBR" class="img-fluid w-100" src="img/cbr.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Honda</h5>
+                  <p>CBR Series</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Harley Davidson" class="img-fluid w-100" src="img/hurley.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Motor Cruiser</h5>
+                  <p>Harley-Davidson Collection</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="gallery-item card overflow-hidden rounded-4 border-0 shadow-sm h-100">
+                <button
+                  class="border-0 p-0 bg-transparent"
+                  data-bs-target="#foto"
+                  data-bs-toggle="modal"
+                  type="button"
+                >
+                  <img alt="Kawasaki Ninja" class="img-fluid w-100" src="img/zx.webp" />
+                </button>
+                <div class="gallery-caption card-body p-4">
+                  <h5>Sport Collection</h5>
+                  <p>Kawasaki Ninja Series</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-information bg-body-tertiary rounded-4 p-3 mt-4">
+            <i class="bi bi-camera-fill"></i>
+            <p>
+              SPORTRENT menghadirkan berbagai pilihan motor sport untuk memberikan pengalaman berkendara yang
+              berbeda dan menyenangkan.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div aria-labelledby="fotoTitle" class="modal fade" id="foto" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="fotoTitle">Galeri SPORTRENT</h2>
+            <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+          </div>
+          <div class="modal-body">
+            <img alt="Motor" class="img-fluid w-100" id="fotoBesar" src="vendor/motorbike.svg" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="text-center text-white py-4">
+      <strong>SPORTRENT</strong>
+      <p>Rental Motor Sport Premium di Semarang</p>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mb-3">
+        <a href="index.html">Home</a>
+        <a href="rental.html">Rental Motor</a>
+        <a href="ketentuan.html">Ketentuan Sewa</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <small>© 2026 SPORTRENT. All Rights Reserved.</small>
+      <a
+        aria-label="Kembali ke atas"
+        class="btn btn-light rounded-circle position-fixed bottom-0 end-0 m-3 d-none"
+        href="#atas"
+        id="keAtas"
+      >
+        <i class="bi bi-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

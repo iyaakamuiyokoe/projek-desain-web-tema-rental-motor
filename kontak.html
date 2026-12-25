@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hubungi Kami | SPORTRENT</title>
+    <link href="vendor/bootstrap.min.css" rel="stylesheet" />
+    <link href="vendor/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body id="atas">
+    <nav aria-label="Menu utama" class="navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          SPORTRENT
+          <small class="d-block">RENTAL MOTOR SPORT</small>
+        </a>
+        <button
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+          class="navbar-toggler"
+          data-bs-target="#navbarMenu"
+          data-bs-toggle="collapse"
+          type="button"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <div class="navbar-nav ms-auto" id="menu"></div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="page-header text-center text-white py-5">
+        <div class="container">
+          <div class="section-line"></div>
+          <h1>Hubungi Kami</h1>
+          <p>Ada pertanyaan mengenai penyewaan motor? Kami siap membantu kebutuhan perjalananmu.</p>
+        </div>
+      </section>
+      <section class="contact-section py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <div class="contact-information">
+                <h2>Informasi Kontak</h2>
+                <p class="contact-intro">Silakan hubungi SPORTRENT melalui informasi kontak berikut.</p>
+                <div class="contact-item d-flex gap-3 mb-3">
+                  <div class="contact-icon fs-2 mb-2"><i class="bi bi-geo-alt-fill"></i></div>
+                  <div>
+                    <h5>Alamat</h5>
+                    <p>Semarang, Jawa Tengah, Indonesia</p>
+                  </div>
+                </div>
+                <div class="contact-item d-flex gap-3 mb-3">
+                  <div class="contact-icon fs-2 mb-2"><i class="bi bi-whatsapp"></i></div>
+                  <div>
+                    <h5>WhatsApp</h5>
+                    <p>Nomor WhatsApp resmi SPORTRENT</p>
+                  </div>
+                </div>
+                <div class="contact-item d-flex gap-3 mb-3">
+                  <div class="contact-icon fs-2 mb-2"><i class="bi bi-envelope-fill"></i></div>
+                  <div>
+                    <h5>Email</h5>
+                    <p>info@sportrent.com</p>
+                  </div>
+                </div>
+                <div class="contact-item d-flex gap-3 mb-3">
+                  <div class="contact-icon fs-2 mb-2"><i class="bi bi-clock-fill"></i></div>
+                  <div>
+                    <h5>Jam Operasional</h5>
+                    <p>Senin - Minggu, 08.00 - 20.00 WIB</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="contact-form-box card border-0 shadow-sm rounded-4 p-4">
+                <h2>Kirim Pesan</h2>
+                <p>Isi formulir berikut untuk mengirimkan pertanyaan atau informasi kepada kami.</p>
+                <form id="contactForm">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label fw-semibold" for="contactName">Nama Lengkap</label>
+                      <input
+                        class="form-control"
+                        id="contactName"
+                        name="nama"
+                        pattern=".*\S.*"
+                        placeholder="Masukkan nama lengkap"
+                        required=""
+                        type="text"
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-semibold" for="contactEmail">Email</label>
+                      <input
+                        class="form-control"
+                        id="contactEmail"
+                        name="email"
+                        pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+                        placeholder="Masukkan email"
+                        required=""
+                        type="email"
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label fw-semibold" for="contactPhone">Nomor Telepon</label>
+                      <input
+                        class="form-control"
+                        id="contactPhone"
+                        name="telepon"
+                        pattern="\+?[0-9]{10,15}"
+                        placeholder="Masukkan nomor telepon"
+                        required=""
+                        title="Masukkan 10–15 angka, boleh diawali tanda +."
+                        type="tel"
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label fw-semibold" for="contactSubject">Subjek Pesan</label>
+                      <input
+                        class="form-control"
+                        id="contactSubject"
+                        name="subjek"
+                        pattern=".*\S.*"
+                        placeholder="Masukkan subjek pesan"
+                        required=""
+                        type="text"
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label fw-semibold" for="contactMessage">Pesan</label>
+                      <textarea
+                        class="form-control"
+                        id="contactMessage"
+                        name="pesan"
+                        placeholder="Tuliskan pesan kamu..."
+                        required=""
+                        rows="5"
+                      ></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn btn-sportrent" type="submit">
+                        Kirim Pesan
+                        <i class="bi bi-send-fill"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <p class="small text-secondary mt-2 mb-0" id="pesan" role="status">
+                    Simulasi formulir. Pesan tidak dikirim ke server.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="text-center text-white py-4">
+      <strong>SPORTRENT</strong>
+      <p>Rental Motor Sport Premium di Semarang</p>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mb-3">
+        <a href="index.html">Home</a>
+        <a href="rental.html">Rental Motor</a>
+        <a href="ketentuan.html">Ketentuan Sewa</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <small>© 2026 SPORTRENT. All Rights Reserved.</small>
+      <a
+        aria-label="Kembali ke atas"
+        class="btn btn-light rounded-circle position-fixed bottom-0 end-0 m-3 d-none"
+        href="#atas"
+        id="keAtas"
+      >
+        <i class="bi bi-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
